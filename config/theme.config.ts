@@ -1,7 +1,7 @@
 export const theme = {
-  primary: "#1E3A5F", // navy
-  secondary: "#0F2138", // navy gelap
-  accent: "#C9A227", // emas
+  primary: "#CE1126", // merah (bendera)
+  secondary: "#0A0A0A", // hitam
+  accent: "#E0B43A", // emas
   background: "#FFFFFF",
   text: "#0F172A",
   muted: "#64748B",

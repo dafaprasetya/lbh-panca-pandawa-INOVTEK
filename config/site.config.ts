@@ -8,7 +8,7 @@ export const siteConfig: SiteConfig = {
     shortProfile:
       "LBH Panca Pandawa Bali adalah lembaga bantuan hukum dan kantor konsultasi hukum yang memberikan pendampingan hukum bagi individu maupun perusahaan. Lembaga ini juga menyediakan bantuan hukum gratis bagi masyarakat kurang mampu yang memiliki SKTM (Surat Keterangan Tidak Mampu).\n\nLBH Panca Pandawa Bali dikelola oleh advokat dan praktisi hukum berpengalaman di Bali yang berkomitmen mengabdi untuk bangsa dan negara dengan memberikan layanan jasa hukum profesional sesuai Undang-Undang Advokat dan Kode Etik Advokat Indonesia.\n\nLBH Panca Pandawa Bali hadir sebagai mitra hukum yang menyediakan layanan konsultasi, pendampingan, jasa hukum dan penyelesaian berbagai permasalahan hukum bagi masyarakat maupun pelaku usaha secara profesional dan terpercaya.",
     logoUrl: "/images/logo.png",
-    heroImageUrl: "/images/bghero.jpg",
+    heroImageUrl: "/images/bghero2.jpg",
     foundedYear: 2020,
   },
 

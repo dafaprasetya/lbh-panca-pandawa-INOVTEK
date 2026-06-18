@@ -26,7 +26,7 @@ export default function Hero() {
         <div className="max-w-2xl" data-aos="fade-up">
           <span className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-accent">
             <span className="h-px w-8 bg-accent" />
-            Lembaga Bantuan Hukum
+            Lembaga Bantuan Hukum - SK KEMENKEMHUM AHU: 0000910-AH 01.18.2021
           </span>
           <h1 className="mt-5 font-serif text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             {company.name}
